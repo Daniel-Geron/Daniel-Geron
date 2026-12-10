@@ -1,0 +1,97 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CE422B,100:512BD4&height=170&section=header&text=Daniel%20Geron&fontColor=ffffff&fontSize=46&fontAlignY=35&desc=tiny%2C%20fast%20native%20apps%20%C2%B7%20no%20Electron&descAlignY=58&descSize=16" width="100%" />
+
+<p align="center">
+  I build <b>small, fast native apps</b> for the tools I use every day.<br>
+  No bundled browser. Just tiny binaries that start instantly and use very little RAM.
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,cs,dotnet,ts,js,kotlin,py,html,css&perline=9" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=windows,androidstudio,pytorch,visualstudio,vscode,git,github&perline=7" />
+</p>
+
+<br>
+
+<h3><img src="https://skillicons.dev/icons?i=rust" height="26" align="top" />&nbsp; Native Windows clients</h3>
+
+<table>
+  <tr>
+    <th></th><th>Project</th><th>What it is</th><th>RAM</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/whatsapp" width="28" /></td>
+    <td><a href="https://github.com/Daniel-Geron/Whatsapp-rs"><b>Whatsapp-rs</b></a></td>
+    <td>Lightweight, unofficial WhatsApp client</td>
+    <td>~35 MB</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/googlecalendar" width="28" /></td>
+    <td><a href="https://github.com/Daniel-Geron/calendar-rs"><b>calendar-rs</b></a></td>
+    <td>Google Calendar + Google Tasks</td>
+    <td>~30 MB</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/googlesheets" width="28" /></td>
+    <td><a href="https://github.com/Daniel-Geron/sheets-rs"><b>sheets-rs</b></a></td>
+    <td>Google Sheets client</td>
+    <td>~15 MB</td>
+  </tr>
+</table>
+
+<h3><img src="https://skillicons.dev/icons?i=windows" height="26" align="top" />&nbsp; Desktop & productivity</h3>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/googletasks" width="28" /></td>
+    <td><a href="https://github.com/Daniel-Geron/TasksBar"><b>TasksBar</b></a></td>
+    <td>A lightweight tasks widget that lives in your Windows taskbar</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/elgato/101010/white" width="28" /></td>
+    <td><a href="https://github.com/Daniel-Geron/TasksBar-Stream-Deck-Plugin"><b>TasksBar for Stream Deck</b></a></td>
+    <td>Control TasksBar from your Stream Deck</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/firefoxbrowser" width="28" /></td>
+    <td><a href="https://github.com/Daniel-Geron/WhatsApp-Pins"><b>WhatsApp-Pins</b></a></td>
+    <td>Firefox add-on that gets around WhatsApp Web's 3-pin limit</td>
+  </tr>
+</table>
+
+<h3><img src="https://cdn.simpleicons.org/steam/171a21/white" height="26" align="top" />&nbsp; Gaming tools</h3>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/steam/171a21/white" width="28" /></td>
+    <td><a href="https://github.com/Daniel-Geron/millennium-quick-switch"><b>millennium-quick-switch</b></a></td>
+    <td>Switch to the Steam account that owns a game and launch it in one click</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/steam/171a21/white" width="28" /></td>
+    <td><a href="https://github.com/Daniel-Geron/steam-collection-management-tool"><b>steam-collection-management-tool</b></a></td>
+    <td>Manage, hide and sync Steam library collections across accounts</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/android" width="28" /></td>
+    <td><a href="https://github.com/Daniel-Geron/smm2-level-downloader-app"><b>smm2-level-downloader-app</b></a></td>
+    <td>Download and inject Mario Maker 2 levels on Android and PC</td>
+  </tr>
+</table>
+
+<h3><img src="https://skillicons.dev/icons?i=pytorch" height="26" align="top" />&nbsp; Other</h3>
+
+<table>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/pytorch" width="28" /></td>
+    <td><a href="https://github.com/Daniel-Geron/MIPDL-Final-Project-Alzheimer-s-MRI-Classification"><b>Alzheimer's MRI Classification</b></a></td>
+    <td>Deep learning final project in medical image processing</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/wearos" width="28" /></td>
+    <td><b>InterTime</b></td>
+    <td>A Wear OS interval timer</td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CE422B,100:512BD4&height=100&section=footer" width="100%" />
