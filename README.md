@@ -13,11 +13,17 @@
 
 <br>
 
-<h3><img src="https://skillicons.dev/icons?i=rust" height="26" align="top" />&nbsp; Native Windows clients</h3>
+<h3><img src="https://skillicons.dev/icons?i=rust" height="26" align="top" />&nbsp; Native desktop clients</h3>
 
 <table>
   <tr>
     <th></th><th>Project</th><th>What it is</th><th>RAM</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/youtube" width="28" /></td>
+    <td><a href="https://github.com/Daniel-Geron/youtube-rs"><b>youtube-rs</b></a></td>
+    <td>Ad-free YouTube with SponsorBlock, Return YouTube Dislike and DeArrow built in</td>
+    <td>~20 MB</td>
   </tr>
   <tr>
     <td align="center"><img src="https://cdn.simpleicons.org/whatsapp" width="28" /></td>
@@ -36,6 +42,12 @@
     <td><a href="https://github.com/Daniel-Geron/sheets-rs"><b>sheets-rs</b></a></td>
     <td>Google Sheets client</td>
     <td>~15 MB</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/youtubemusic" width="28" /></td>
+    <td><a href="https://github.com/Daniel-Geron/ytm-rs-plus"><b>ytm-rs-plus</b></a></td>
+    <td>YouTube Music for Windows, macOS and Linux: my fork of ytm-rs with dynamic album-art themes, visualizers and speed keys</td>
+    <td>~130 MB</td>
   </tr>
 </table>
 
