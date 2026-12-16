@@ -26,6 +26,12 @@
     <td>~20 MB</td>
   </tr>
   <tr>
+    <td align="center"><img src="icons/twitch-rs.png" width="44" /></td>
+    <td><a href="https://github.com/Daniel-Geron/twitch-rs"><b>twitch-rs</b></a></td>
+    <td>Twitch with ad blocking and BetterTTV and FrankerFaceZ features built in</td>
+    <td>~20 MB</td>
+  </tr>
+  <tr>
     <td align="center"><img src="icons/Whatsapp-rs.png" width="44" /></td>
     <td><a href="https://github.com/Daniel-Geron/Whatsapp-rs"><b>Whatsapp-rs</b></a></td>
     <td>Lightweight, unofficial WhatsApp client</td>
@@ -55,6 +61,11 @@
 
 <table>
   <tr>
+    <td align="center"><img src="icons/companion-rs.png" width="44" /></td>
+    <td><a href="https://github.com/Daniel-Geron/companion-rs"><b>companion-rs</b></a></td>
+    <td>A voice companion to talk to while you game or code, with Gemini Live or Claude, in English and Hebrew</td>
+  </tr>
+  <tr>
     <td align="center"><img src="icons/TasksBar.png" width="44" /></td>
     <td><a href="https://github.com/Daniel-Geron/TasksBar"><b>TasksBar</b></a></td>
     <td>A lightweight tasks widget that lives in your Windows taskbar</td>
@@ -63,6 +74,11 @@
     <td align="center"><img src="icons/TasksBar-Stream-Deck-Plugin.png" width="44" /></td>
     <td><a href="https://github.com/Daniel-Geron/TasksBar-Stream-Deck-Plugin"><b>TasksBar for Stream Deck</b></a></td>
     <td>Control TasksBar from your Stream Deck</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/elgato/101010/white" width="44" /></td>
+    <td><a href="https://github.com/Daniel-Geron/StreamDeck-Plugin-Manager"><b>Stream Deck Plugin Manager</b></a></td>
+    <td>Turn Stream Deck plugins on and off without uninstalling them</td>
   </tr>
   <tr>
     <td align="center"><img src="https://cdn.simpleicons.org/firefoxbrowser" width="44" /></td>
