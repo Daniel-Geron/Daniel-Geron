@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CE422B,100:512BD4&height=170&section=header&text=Daniel%20Geron&fontColor=ffffff&fontSize=46&fontAlignY=35&desc=tiny%2C%20fast%20native%20apps%20%C2%B7%20no%20Electron&descAlignY=58&descSize=16" width="100%" />
+<img src="manga/banner.svg" alt="Daniel Geron: tiny, fast native apps, no Electron" width="100%" />
 
 <p align="center">
   I build <b>small, fast native apps</b> for the tools I use every day.<br>
@@ -6,14 +6,12 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,cs,dotnet,ts,js,kotlin,py,html,css&perline=9" />
-  <br>
-  <img src="https://skillicons.dev/icons?i=windows,androidstudio,pytorch,visualstudio,vscode,git,github&perline=7" />
+  <img src="manga/stack.svg" alt="Rust, C#, .NET, TypeScript, JavaScript, Kotlin, Python, HTML, CSS, Windows, Android Studio, PyTorch, Visual Studio, VS Code, Git, GitHub" width="560" />
 </p>
 
 <br>
 
-<h3><img src="https://skillicons.dev/icons?i=rust" height="26" align="top" />&nbsp; Native desktop clients</h3>
+<h3><img src="manga/clients.svg" alt="Native desktop clients" height="56" /></h3>
 
 <table>
   <tr>
@@ -57,7 +55,7 @@
   </tr>
 </table>
 
-<h3><img src="https://skillicons.dev/icons?i=windows" height="26" align="top" />&nbsp; Desktop & productivity</h3>
+<h3><img src="manga/desktop.svg" alt="Desktop &amp; productivity" height="56" /></h3>
 
 <table>
   <tr>
@@ -87,7 +85,7 @@
   </tr>
 </table>
 
-<h3><img src="https://cdn.simpleicons.org/steam/171a21/white" height="26" align="top" />&nbsp; Gaming tools</h3>
+<h3><img src="manga/gaming.svg" alt="Gaming tools" height="56" /></h3>
 
 <table>
   <tr>
@@ -107,7 +105,7 @@
   </tr>
 </table>
 
-<h3><img src="https://skillicons.dev/icons?i=pytorch" height="26" align="top" />&nbsp; Other</h3>
+<h3><img src="manga/other.svg" alt="Other" height="56" /></h3>
 
 <table>
   <tr>
@@ -122,4 +120,4 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CE422B,100:512BD4&height=100&section=footer" width="100%" />
+<img src="manga/footer.svg" alt="Thanks for stopping by!" width="100%" />
