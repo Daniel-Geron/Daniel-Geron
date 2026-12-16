@@ -1,4 +1,4 @@
-<img src="manga/banner.svg" alt="Daniel Geron: tiny, fast native apps, no Electron" width="100%" />
+<img src="manga/banner-zoom.svg" alt="Daniel Geron: tiny, fast native apps, no Electron" width="100%" />
 
 <p align="center">
   I build <b>small, fast native apps</b> for the tools I use every day.<br>
