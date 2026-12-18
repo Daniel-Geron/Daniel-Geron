@@ -38,6 +38,12 @@
     <td>~35 MB</td>
   </tr>
   <tr>
+    <td align="center"><img src="icons/gmail-rs.png" width="44" /></td>
+    <td><a href="https://github.com/Daniel-Geron/gmail-rs"><b>gmail-rs</b></a></td>
+    <td>Gmail with several accounts at once, background notifications for all of them and full Hebrew/RTL support</td>
+    <td>~25 MB</td>
+  </tr>
+  <tr>
     <td align="center"><img src="icons/calendar-rs.png" width="44" /></td>
     <td><a href="https://github.com/Daniel-Geron/calendar-rs"><b>calendar-rs</b></a></td>
     <td>Google Calendar + Google Tasks</td>
@@ -64,6 +70,11 @@
     <td align="center"><img src="icons/companion-rs.png" width="44" /></td>
     <td><a href="https://github.com/Daniel-Geron/companion-rs"><b>companion-rs</b></a></td>
     <td>A voice companion to talk to while you game or code, with Gemini Live or Claude, in English and Hebrew</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="icons/ink-rs.png" width="44" /></td>
+    <td><a href="https://github.com/Daniel-Geron/ink-rs"><b>ink-rs</b></a></td>
+    <td>Draw on your screen: a smooth, very light ppInk alternative (0.1 MB RAM idle)</td>
   </tr>
   <tr>
     <td align="center"><img src="icons/TasksBar.png" width="44" /></td>
