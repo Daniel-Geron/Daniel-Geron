@@ -88,7 +88,7 @@
   </tr>
   <tr>
     <td align="center"><img src="https://cdn.simpleicons.org/elgato/101010/white" width="44" /></td>
-    <td><a href="https://github.com/Daniel-Geron/StreamDeck-Plugin-Manager"><b>Stream Deck Plugin Manager</b></a></td>
+    <td><a href="https://github.com/Daniel-Geron/StreamDeck-Plugin-Manager"><b>StreamDeck Plugin Manager</b></a></td>
     <td>Turn Stream Deck plugins on and off without uninstalling them</td>
   </tr>
   <tr>
